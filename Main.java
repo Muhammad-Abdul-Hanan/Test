@@ -12,5 +12,8 @@ public class Main {
         System.out.println("Processed " + numbers.length + " items.");
         System.out.println("Total sum: " + sum);
         System.out.println("Task completed successfully.");
+
+        System.out.println("Hello, World!");
     }
 }
+

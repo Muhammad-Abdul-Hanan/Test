@@ -9,6 +9,8 @@ public class Main {
             sum += num;
         }
 
+        abcded
+
         System.out.println("Processed " + numbers.length + " items.");
         System.out.println("Total sum: " + sum);
         System.out.println("Task completed successfully.");
